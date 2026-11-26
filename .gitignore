@@ -1,0 +1,38 @@
+# Data and outputs (private or large): the engine root can point elsewhere (--root / RIDGELIFTER_ROOT)
+out/
+projects/
+references/
+configs/
+*.history.jsonl
+# Scratch, backups, caches
+_backups/
+_to_delete/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+python_path.txt
+.venv/
+mcp_config.json
+data_root.txt
+# Local-only files (names to scan for, see tests/test_no_personal_info.py)
+*.local.txt
+# One-off build scripts that point at private project files
+scripts/mesh_rebuild/
+scripts/v5_build/
+scripts/v6_apply/
+# Editor build inputs (editor/dist is tracked: it ships)
+editor/node_modules/
+# Golden check inputs and hashes are a local safety net (they point at private reference files)
+tests/golden/projects/
+tests/golden/hashes.json
+engine.log
+export_dirs.txt
+# Internal write-ups that name private projects and design documents
+V*_REVIEW.md
+V*_WISHLIST.md
+# Prototype pictures (some traced from reference images): not part of the release
+scripts/dune_prototypes/*.png
+# A Windows data path read as a relative folder name on Linux (a stray folder named after the drive path)
+/E:*
+/E[A-Za-z]*Projects*

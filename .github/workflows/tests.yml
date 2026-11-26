@@ -1,0 +1,41 @@
+name: tests
+
+# Every push and pull request: the fast Python tests and the editor's TypeScript build, on Windows (the platform RidgeLifter is made for).
+# A release is only cut from a green run.
+on:
+  push:
+  pull_request:
+
+jobs:
+  fast-tests:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install the packages
+        run: python -m pip install -r requirements.txt
+      - name: Fast tests
+        env:
+          NO_PAUSE: "1"
+        shell: cmd
+        run: run_tests.bat fast
+
+  editor-build:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: editor/package-lock.json
+      - name: Build the editor (TypeScript check, then vite)
+        working-directory: editor
+        run: |
+          npm ci
+          npm run build

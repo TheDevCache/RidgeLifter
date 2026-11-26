@@ -1,0 +1,31 @@
+# RidgeLifter: project settings (v6.2 S0, 5.3d section 3.3). Replaces pytest.ini.
+
+[project]
+name = "ridgelifter"
+version = "0.8.0"
+description = "Terrain generator for soaring-flight games: layered landforms, wind-relevant ridges and dunes, heightmap export."
+requires-python = ">=3.10"
+license = { text = "AGPL-3.0-or-later" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+markers = [
+    "slow: takes 20 s or more; skipped by run_tests.bat fast (the list is in tests/conftest.py)",
+    "browser: needs a headless browser",
+]
+
+# Lint settings. NOT yet baselined: there was no ruff in the environment that wrote this file. Run `ruff check --statistics ridgelifter` once on the user's machine, then move
+# whatever it reports into per-file-ignores so that the list only shrinks (5.3d section 3.3 item 1). Until then ruff is advisory, not a gate.
+[tool.ruff]
+line-length = 200
+target-version = "py310"
+extend-exclude = ["editor", "out", "projects", "references", "_backups", "_to_delete"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "BLE"]
+ignore = ["E501", "E741", "E731", "E701", "E702", "E703", "B008", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402", "BLE001", "B011"]
+"scripts/*" = ["E402"]

@@ -1,0 +1,1006 @@
+{
+ "characters": 19877,
+ "count": 28,
+ "tools": {
+  "add_item": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "layer"
+    },
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "list_name"
+    },
+    {
+     "annotation": "dict",
+     "default": null,
+     "name": "item"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "add_layer": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "type"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "name"
+    },
+    {
+     "annotation": "list[list[float]] | None",
+     "default": "None",
+     "name": "points"
+    },
+    {
+     "annotation": "str",
+     "default": "'norm'",
+     "name": "space"
+    },
+    {
+     "annotation": "str",
+     "default": "'polygon'",
+     "name": "shape_kind"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "props"
+    },
+    {
+     "annotation": "int | None",
+     "default": "None",
+     "name": "index"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "copy_of"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "adjust_heights": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'scale'",
+     "name": "op"
+    },
+    {
+     "annotation": "float",
+     "default": "1.0",
+     "name": "value"
+    },
+    {
+     "annotation": "list[str] | None",
+     "default": "None",
+     "name": "layers"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "group"
+    },
+    {
+     "annotation": "list[str] | None",
+     "default": "None",
+     "name": "all_except"
+    },
+    {
+     "annotation": "str",
+     "default": "'sea'",
+     "name": "about"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "align": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "layer"
+    },
+    {
+     "annotation": "str",
+     "default": "'mesh'",
+     "name": "op"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "batch": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "list[dict] | None",
+     "default": "None",
+     "name": "ops"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "ops_file"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "dry_run"
+    },
+    {
+     "annotation": "str",
+     "default": "'summary'",
+     "name": "detail"
+    },
+    {
+     "annotation": "bool | None",
+     "default": "None",
+     "name": "background"
+    }
+   ]
+  },
+  "check": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "list[str] | None",
+     "default": "None",
+     "name": "kinds"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    }
+   ]
+  },
+  "derive_shape": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "layer"
+    },
+    {
+     "annotation": "str",
+     "default": "'inset'",
+     "name": "op"
+    },
+    {
+     "annotation": "list[str] | None",
+     "default": "None",
+     "name": "parents"
+    },
+    {
+     "annotation": "float | None",
+     "default": "None",
+     "name": "distance_m"
+    },
+    {
+     "annotation": "float | None",
+     "default": "None",
+     "name": "factor"
+    },
+    {
+     "annotation": "float | None",
+     "default": "None",
+     "name": "tolerance_m"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "partition"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "cell"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "name"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    }
+   ]
+  },
+  "edit_graph": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "layer"
+    },
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "op"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "from_node"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "to_node"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "node"
+    },
+    {
+     "annotation": "float | None",
+     "default": "None",
+     "name": "x"
+    },
+    {
+     "annotation": "float | None",
+     "default": "None",
+     "name": "y"
+    },
+    {
+     "annotation": "str",
+     "default": "'norm'",
+     "name": "space"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "to"
+    },
+    {
+     "annotation": "float | None",
+     "default": "None",
+     "name": "tolerance_m"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "node_id"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "item"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "export": {
+   "kind": "file",
+   "params": [
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "out_dir"
+    },
+    {
+     "annotation": "int | None",
+     "default": "None",
+     "name": "resolution"
+    },
+    {
+     "annotation": "bool",
+     "default": "True",
+     "name": "include_project"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "background"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "bake"
+    },
+    {
+     "annotation": "list[str] | None",
+     "default": "None",
+     "name": "formats"
+    },
+    {
+     "annotation": "int | None",
+     "default": "None",
+     "name": "tile_size"
+    },
+    {
+     "annotation": "int",
+     "default": "4",
+     "name": "mesh_step"
+    },
+    {
+     "annotation": "list[str] | None",
+     "default": "None",
+     "name": "maps"
+    },
+    {
+     "annotation": "str | float",
+     "default": "'sea'",
+     "name": "datum"
+    },
+    {
+     "annotation": "bool | list[str] | None",
+     "default": "None",
+     "name": "lines"
+    },
+    {
+     "annotation": "str",
+     "default": "'m'",
+     "name": "crs"
+    }
+   ]
+  },
+  "generate": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "kind"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "layer"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "get_layer": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "layer"
+    },
+    {
+     "annotation": "bool | None",
+     "default": "None",
+     "name": "summary"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "detail"
+    }
+   ]
+  },
+  "history": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "int",
+     "default": "20",
+     "name": "limit"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "full"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "layer"
+    },
+    {
+     "annotation": "str",
+     "default": "'list'",
+     "name": "action"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "id"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "a"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "b"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "path"
+    },
+    {
+     "annotation": "int | None",
+     "default": "None",
+     "name": "epoch"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "upto"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "force"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "label"
+    }
+   ]
+  },
+  "job": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'list'",
+     "name": "action"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "id"
+    },
+    {
+     "annotation": "bool",
+     "default": "True",
+     "name": "with_result"
+    },
+    {
+     "annotation": "float",
+     "default": "20.0",
+     "name": "timeout_s"
+    }
+   ]
+  },
+  "list_layers": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "type"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "group"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "name"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "status"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "author"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "proposals"
+    }
+   ]
+  },
+  "lock": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'list'",
+     "name": "action"
+    },
+    {
+     "annotation": "list | None",
+     "default": "None",
+     "name": "points"
+    },
+    {
+     "annotation": "str",
+     "default": "'norm'",
+     "name": "space"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "name"
+    },
+    {
+     "annotation": "float",
+     "default": "1.0",
+     "name": "tolerance_m"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "area"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "markup": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'list'",
+     "name": "action"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "item"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "project": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'info'",
+     "name": "action"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "remove_item": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "layer"
+    },
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "path"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "bridge"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "remove_layer": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "layer"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "render": {
+   "kind": "image",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'hillshade'",
+     "name": "view"
+    },
+    {
+     "annotation": "list[float] | None",
+     "default": "None",
+     "name": "region"
+    },
+    {
+     "annotation": "str",
+     "default": "'norm'",
+     "name": "space"
+    },
+    {
+     "annotation": "int",
+     "default": "1024",
+     "name": "size"
+    },
+    {
+     "annotation": "bool",
+     "default": "True",
+     "name": "outlines"
+    },
+    {
+     "annotation": "bool",
+     "default": "True",
+     "name": "edge_numbers"
+    },
+    {
+     "annotation": "bool",
+     "default": "True",
+     "name": "grid"
+    },
+    {
+     "annotation": "bool",
+     "default": "True",
+     "name": "warnings"
+    },
+    {
+     "annotation": "float | None",
+     "default": "None",
+     "name": "contours_m"
+    },
+    {
+     "annotation": "float",
+     "default": "2.0",
+     "name": "z_factor"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "highlight"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "final"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "markup"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    },
+    {
+     "annotation": "int | str | None",
+     "default": "None",
+     "name": "resolution"
+    }
+   ]
+  },
+  "sample": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'points'",
+     "name": "at"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    },
+    {
+     "annotation": "int | str | None",
+     "default": "None",
+     "name": "resolution"
+    }
+   ]
+  },
+  "schema": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "type"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "field"
+    },
+    {
+     "annotation": "str | bool | None",
+     "default": "None",
+     "name": "guide"
+    }
+   ]
+  },
+  "status": {
+   "kind": "read",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "text"
+    }
+   ]
+  },
+  "update_item": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "layer"
+    },
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "path"
+    },
+    {
+     "annotation": "Any",
+     "default": null,
+     "name": "value"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "space"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "update_layer": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": null,
+     "name": "layer"
+    },
+    {
+     "annotation": "dict",
+     "default": null,
+     "name": "changes"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "variants": {
+   "kind": "image",
+   "params": [
+    {
+     "annotation": "list[dict] | None",
+     "default": "None",
+     "name": "variants"
+    },
+    {
+     "annotation": "str",
+     "default": "'hillshade'",
+     "name": "view"
+    },
+    {
+     "annotation": "int",
+     "default": "512",
+     "name": "size"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "camera"
+    },
+    {
+     "annotation": "list[float] | None",
+     "default": "None",
+     "name": "region"
+    },
+    {
+     "annotation": "str",
+     "default": "'norm'",
+     "name": "space"
+    },
+    {
+     "annotation": "bool",
+     "default": "True",
+     "name": "include_current"
+    },
+    {
+     "annotation": "bool",
+     "default": "False",
+     "name": "final"
+    },
+    {
+     "annotation": "str",
+     "default": "'run'",
+     "name": "action"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "id"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "views": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'list'",
+     "name": "action"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "name"
+    },
+    {
+     "annotation": "dict | None",
+     "default": "None",
+     "name": "args"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  },
+  "weld": {
+   "kind": "edit",
+   "params": [
+    {
+     "annotation": "str",
+     "default": "'list'",
+     "name": "action"
+    },
+    {
+     "annotation": "list | None",
+     "default": "None",
+     "name": "vertices"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "weld_id"
+    },
+    {
+     "annotation": "Any",
+     "default": "None",
+     "name": "vertex"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "layer_a"
+    },
+    {
+     "annotation": "list[int] | None",
+     "default": "None",
+     "name": "edges_a"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "layer_b"
+    },
+    {
+     "annotation": "list[int] | None",
+     "default": "None",
+     "name": "edges_b"
+    },
+    {
+     "annotation": "str | None",
+     "default": "None",
+     "name": "reason"
+    }
+   ]
+  }
+ }
+}

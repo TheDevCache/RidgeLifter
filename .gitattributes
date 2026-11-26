@@ -1,0 +1,2 @@
+# Windows batch files keep CRLF line endings whatever core.autocrlf says (cmd.exe misreads some LF-only scripts)
+*.bat -text
