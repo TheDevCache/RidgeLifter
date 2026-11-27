@@ -2,7 +2,7 @@
 
 ![A map made with RidgeLifter: the example island, hillshaded](docs/images/example_map.png)
 
-RidgeLifter is a terrain generator for soaring-flight games. You build a map as a stack of layers (an island, hills, ridges, rivers, dunes, roads, painted surfaces, imported meshes), look at it in a browser editor in 2D and 3D, check that it flies and drives the way you meant, and export a heightmap (with masks and road lines) for Unreal or Unity. The map is plain data you can edit by hand, or let an AI agent edit through MCP while you watch.
+RidgeLifter is MCP server built to facilitate collaborative terrain development with an AI agent. You build a map as a stack of layers (an island, hills, ridges, rivers, dunes, roads, painted surfaces, imported meshes), look at it in a browser editor in 2D and 3D, check that it flies and drives the way you meant, and export a heightmap (with masks and road lines) for Unreal or Unity. The map is plain data you can edit by hand, or let an AI agent edit through MCP while you watch.
 
 ## What you need
 
